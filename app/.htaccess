@@ -1,0 +1,2 @@
+# Block direct web requests to files inside the app folder.
+Require all denied
